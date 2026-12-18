@@ -7,6 +7,6 @@ public class DeviceLockRemoverActivity extends Activity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        // Aquí iría tu lógica para desbloquear
+        // Lógica básica para evitar errores de compilación
     }
 }

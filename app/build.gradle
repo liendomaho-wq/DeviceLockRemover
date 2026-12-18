@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'com.example.devicelockremover'
+    namespace 'com.liendomaho.devicelockremover' // Cambia esto si es necesario
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.example.devicelockremover"
+        applicationId "com.liendomaho.devicelockremover"
         minSdk 21
         targetSdk 34
         versionCode 1
@@ -17,9 +17,7 @@ android {
     buildTypes {
         release {
             minifyEnabled false
-        }
-        debug {
-            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
     }
     compileOptions {
@@ -29,5 +27,8 @@ android {
 }
 
 dependencies {
-    // No se necesitan librerías externas, usamos la API nativa de Android
+    // IMPORTANTE: Esto le da acceso a TODAS las clases de Android sin necesidad de importar paquetes específicos
+    providedOnly 'androidx.annotation:annotation:1.7.0' 
+    // Si necesitas usar APIs específicas que fallan, usa esto para evitar errores de "package not found":
+    implementation files('/path/to/android/framework.jar') 
 }

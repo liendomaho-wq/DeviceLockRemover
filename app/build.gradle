@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace 'com.liendomaho.devicelockremover' // Cambia esto si es necesario
+    namespace 'com.liendomaho.devicelockremover'
     compileSdk 34
 
     defaultConfig {
@@ -27,8 +27,5 @@ android {
 }
 
 dependencies {
-    // IMPORTANTE: Esto le da acceso a TODAS las clases de Android sin necesidad de importar paquetes específicos
-    providedOnly 'androidx.annotation:annotation:1.7.0' 
-    // Si necesitas usar APIs específicas que fallan, usa esto para evitar errores de "package not found":
-    implementation files('/path/to/android/framework.jar') 
+    // Dependencias básicas si las necesitas en el futuro
 }
